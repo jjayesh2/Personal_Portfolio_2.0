@@ -38,17 +38,21 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
   },
   {
     id: 'post-pvgcoe-2026',
-    title: 'PVGCOE Nashik National Hackathon — LifeLoop',
+    title: 'Hack-A-Night 2026 — PVGCOE Nashik (LifeLoop)',
     date: '9–10 Oct 2026',
-    event: 'PVGCOE Nashik National Hackathon',
-    // Up to 8 WebP files in public/assets/posts/ (e.g. 'pvgcoe-1.webp', ..., 'pvgcoe-8.webp')
-    images: [],
-    // TODO: [CONFIRM LinkedIn post URL for PVGCOE Nashik]
-    postUrl: null,
-    // TODO: Paste exact LinkedIn caption when available
+    event: 'Hack-A-Night 2026 — PVGCOE Nashik National Hackathon',
+    images: [
+      'hack-a-night-1-team.webp',
+      'hack-a-night-2-booth.webp',
+      'hack-a-night-3-mentoring.webp',
+      'hack-a-night-4-badges.webp',
+      'hack-a-night-5-bonfire.webp',
+      'hack-a-night-6-lifeloop.webp',
+      'hack-a-night-7-cert.webp',
+    ],
+    postUrl: 'https://lnkd.in/p/ggbJBPn9',
     caption: '',
     linkedEvent: 'pvgcoe-2026',
-    todoNote: 'TODO: Add up to 8 WebP photos in public/assets/posts/',
   },
   {
     id: 'post-dyp-kurukshetra-2026',
