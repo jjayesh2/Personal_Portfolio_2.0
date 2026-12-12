@@ -89,8 +89,8 @@ export const IDENTITY = {
   oneLineSummary:
     'I build full-stack Java and React web platforms, payment risk engines, and applied AI prototypes.',
   bio: [
-    'I am Jayesh Sanjay Jadhav, a third-year Computer Engineering student in Nashik, Maharashtra, India, targeting SDE internships and full-stack or backend roles starting January 2027.',
-    'Most of my work sits in Java, Spring Boot, React, TypeScript, and Python. I focus on shipping functional systems for hackathons, client freelance projects, and open-source applications like Apicurio Registry.',
+    'I am Jayesh Sanjay Jadhav, a third-year Computer Engineering student in Nashik, Maharashtra, India, and an aspiring Java AI developer. I build enterprise applications using Java, Spring Boot, and Spring AI, and I enjoy turning real problems into working, scalable software.',
+    'I also lead teams in hackathons and work on projects that combine backend engineering with AI.',
   ],
   photo: {
     src: '/assets/photos/jayesh-profile.webp',
@@ -105,6 +105,7 @@ export const HERO_STATS = [
   { label: 'International hackathon finalist', code: 'STAT-01' },
   { label: '3x national finalist', code: 'STAT-02' },
   { label: 'Apicurio Registry open-source', code: 'STAT-03' },
+   { label: 'Internshala Student Partner Program', code: 'STAT-04' },
 ] as const;
 
 export const FEATURED_PROJECTS: FeaturedProject[] = [
@@ -141,7 +142,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     stack: ['Java', 'Spring Boot', 'React', 'Tailwind CSS', 'H2', 'Docker'],
     role: 'Backend & frontend developer',
     // TODO: [CONFIRM PayGuard GitHub repo URL]
-    githubUrl: null,
+    githubUrl: 'https://github.com/jjayesh2/PAY-GUARD-',
     // TODO: [CONFIRM PayGuard live URL]
     liveUrl: null,
     screenshots: [],
@@ -302,13 +303,13 @@ export const EXPERIENCE: ExperienceItem[] = [
     summary: 'Promoted internships and training programs to peers on campus.',
   },
   {
-    id: 'crimex-cfo',
-    role: 'CFO / Strategy',
-    organization: 'Team Crimex AI (student startup)',
-    type: 'Team Venture',
-    period: '2026',
+    id: 'hackathon-team-leader',
+    role: 'Hackathon Team Leader',
+    organization: 'Hackathons',
+    type: 'Leadership',
+    period: '2024 - present',
     summary:
-      'Worked as CFO and strategy lead for Third Eye, an AI-based threat detection idea from CCTV feeds. My role covered finance and strategy, not building the AI.',
+      'Led student teams as team leader across multiple hackathons, reaching national and international finalist rounds.',
   },
 ];
 
@@ -319,10 +320,10 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     date: '12 Sept 2026',
     category: 'Hackathon',
     // TODO: [CONFIRM project name and repo for AI4SDG]
-    project: null,
+    project: 'Women Safety',
     result: 'Top 60 of 900+ teams, grand finale (Certificate of participation)',
     role: 'Team Lead and Backend Developer (Team Astra Codex)',
-    repoUrl: null,
+    repoUrl: 'https://github.com/jjayesh2/Safe_Route',
     todoNote: 'TODO: Add AI4SDG project name and repo URL in src/data/content.ts',
   },
   {
@@ -332,7 +333,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: 'Hackathon',
     project: 'LifeLoop',
     result: 'National finalist',
-    role: 'Team member',
+    role: 'Development & Strategy Lead',
     repoUrl: 'https://github.com/jjayesh2/Life-Loop',
   },
   {
@@ -341,10 +342,10 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     date: '2026',
     category: 'Hackathon',
     // TODO: [CONFIRM project name and repo for Kurukshetra DYP Pune]
-    project: null,
+    project: 'AutoNomics',
     result: 'Top 20 out of 70 teams in domain (Certificate of Appreciation)',
-    role: 'Team Tejomay',
-    repoUrl: null,
+    role: 'Team & Strategy Lead',
+    repoUrl: 'https://github.com/jjayesh2/Autonomix',
     todoNote: 'TODO: Add Kurukshetra project name and repo URL in src/data/content.ts',
   },
   {
@@ -354,7 +355,9 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: 'Hackathon',
     project: 'Theme: Kumbh Mela Innovation',
     result: '4th rank, one of 4 finalist teams',
-    role: 'Team Lead (Team Tejomay)',
+    role: 'Team & Strategy Lead (Team Tejomay)',
+    repoUrl: 'https://github.com/jjayesh2/Kumbh-Setu',
+
   },
   {
     id: 'ide-bootcamp-2026',
