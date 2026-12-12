@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-hud: "Orbitron", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #070709;
+  --color-obsidian-soft: #0d0a0c;
+  --color-crimson-panel: #130b0f;
+  --color-crimson: #ff1e42;
+  --color-crimson-strong: #d91436;
+  --color-crimson-text: #ff526f;
+  --color-crimson-line: rgba(255, 30, 66, 0.28);
+  --color-hud-white: #f4eff1;
+  --color-hud-muted: #b3a6ab;
+}
+
+@layer base {
+  html {
+    background-color: #070709;
+    color: #f4eff1;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #070709;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(255, 30, 66, 0.09) 0%, transparent 55%),
+      linear-gradient(to right, rgba(255, 30, 66, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 30, 66, 0.045) 1px, transparent 1px);
+    background-size: 100% 100%, 48px 48px, 48px 48px;
+    background-position: center top, center top, center top;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ff4d6d;
+    outline-offset: 3px;
+  }
+}
+
+.hud-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.hud-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 30, 66, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 30, 66, 0.11) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Infinite right-to-left & left-to-right sliding track animations */
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-rtl var(--marquee-duration, 65s) linear infinite;
+}
+
+.marquee-track-ltr {
+  animation-name: marquee-ltr;
+}
+
+.marquee-container:hover .marquee-track,
+.marquee-container:focus-within .marquee-track,
+.marquee-track.marquee-paused {
+  animation-play-state: paused;
+}
+
+/* Futuristic HUD animations */
+@keyframes hud-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hud-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes hud-scan-vertical {
+  0% {
+    transform: translate3d(0, -10%, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.45;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(0, 110vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes hud-pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 30, 66, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 22px 2px rgba(255, 30, 66, 0.35);
+  }
+}
+
+@keyframes hud-cube-rotate {
+  0% {
+    transform: rotateX(-24deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(-24deg) rotateY(360deg);
+  }
+}
+
+.hud-spin-slow {
+  animation: hud-spin-slow 26s linear infinite;
+}
+
+.hud-spin-reverse {
+  animation: hud-spin-reverse 18s linear infinite;
+}
+
+.hud-scanline {
+  animation: hud-scan-vertical 9s linear infinite;
+}
+
+.hud-pulse-glow {
+  animation: hud-pulse-glow 3.5s ease-in-out infinite;
+}
+
+/* 3D wireframe cube from reference aesthetic */
+.hud-cube-scene {
+  perspective: 520px;
+}
+
+.hud-cube {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  transform-style: preserve-3d;
+  animation: hud-cube-rotate 16s linear infinite;
+}
+
+.hud-cube-face {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 30, 66, 0.72);
+  background:
+    linear-gradient(to right, rgba(255, 30, 66, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 30, 66, 0.22) 1px, transparent 1px),
+    rgba(255, 30, 66, 0.08);
+  background-size: 19px 19px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .marquee-scroll-fallback {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .marquee-duplicate {
+    display: none;
+  }
+
+  .hud-spin-slow,
+  .hud-spin-reverse,
+  .hud-scanline,
+  .hud-pulse-glow,
+  .hud-cube {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 30, 66, 0.35);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 30, 66, 0.65);
+}

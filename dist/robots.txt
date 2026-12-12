@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jayeshjadhav.vercel.app/sitemap.xml
