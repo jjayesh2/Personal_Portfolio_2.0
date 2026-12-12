@@ -132,8 +132,8 @@ function PostCards({
                     {post.caption}
                   </p>
                 ) : (
-                  <p className="mt-2 font-mono text-[11px] text-[#b3a6ab]">
-                    TODO: Add exact caption in src/data/posts.ts
+                  <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#b3a6ab]">
+                    {post.event}
                   </p>
                 )}
               </div>
