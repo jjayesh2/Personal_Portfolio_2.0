@@ -56,7 +56,8 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '2026',
     event: 'Kurukshetra — National Level Hackathon (D. Y. Patil, Pune)',
     // Up to 8 WebP files in public/assets/posts/ (e.g. 'dyp-1.webp', ..., 'dyp-8.webp')
-    images: [],
+    images: [
+    ],
     // TODO: [CONFIRM LinkedIn post URL for DYP Kurukshetra]
     postUrl: null,
     // TODO: Paste exact LinkedIn caption when available
@@ -70,11 +71,7 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '17–18 Sept 2026',
     event: 'MET Bhujbal Knowledge City, Nashik',
     // Up to 8 WebP files in public/assets/posts/ (e.g. 'met-1.webp', ..., 'met-8.webp')
-    images: [
-    'MET1.png',
-    'MET2.png',
-    'MET3.png',
-  ],
+    images: [],
     postUrl: 'https://lnkd.in/p/gXXx2V46',
     // TODO: Paste exact LinkedIn caption when available
     caption: '',
