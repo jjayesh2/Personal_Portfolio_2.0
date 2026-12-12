@@ -199,11 +199,16 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       'As a team member for the PVGCOE Nashik national hackathon, I helped build a multi-branch blood supply chain system that uses Mixed-Integer Linear Programming (MILP) optimization to plan unit transfers between branches alongside WebSocket live telemetry for shortages and disasters.',
     stack: ['MILP Optimization', 'WebSockets'],
     role: 'Team member',
-    // TODO: [CONFIRM LifeLoop GitHub repo URL]
-    githubUrl: null,
+    githubUrl: 'https://github.com/jjayesh2/Life-Loop',
     liveUrl: null,
-    screenshots: [],
-    screenshotTodo: 'TODO: Add WebP screenshots in public/assets/projects/lifeloop/',
+    screenshots: [
+      {
+        src: '/assets/projects/lifeloop-dashboard.webp',
+        alt: 'LifeLoop Metropolitan Blood Logistics Dashboard screenshot built for PVGCOE Hack-A-Night 2026',
+        width: 1024,
+        height: 576,
+      },
+    ],
   },
 ];
 
@@ -322,12 +327,13 @@ export const ACHIEVEMENTS: AchievementItem[] = [
   },
   {
     id: 'pvgcoe-2026',
-    event: 'PVGCOE Nashik National Hackathon',
+    event: 'Hack-A-Night 2026 — PVGCOE Nashik National Hackathon',
     date: '9–10 Oct 2026',
     category: 'Hackathon',
     project: 'LifeLoop',
     result: 'National finalist',
     role: 'Team member',
+    repoUrl: 'https://github.com/jjayesh2/Life-Loop',
   },
   {
     id: 'dyp-kurukshetra-2026',
