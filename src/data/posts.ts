@@ -28,9 +28,11 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '12 Sept 2026',
     event: 'AI4SDG "INNOVATE 4 IMPACT" Global Hackathon 2026',
     // Up to 8 WebP files in public/assets/posts/ (e.g. 'ai4sdg-1.webp', ..., 'ai4sdg-8.webp')
-    images: [],
+    images: [
+      'AI4SDG-1.jpg',
+    ],
     // TODO: [CONFIRM LinkedIn post URL for AI4SDG]
-    postUrl: null,
+    postUrl: 'https://lnkd.in/p/gA9WY9Vs',
     // TODO: Paste exact LinkedIn caption when available
     caption: '',
     linkedEvent: 'ai4sdg-2026',
@@ -42,8 +44,8 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '9–10 Oct 2026',
     event: 'Hack-A-Night 2026 — PVGCOE Nashik National Hackathon',
     images: [
-      'hack-a-night-1-team.webp',
       'hack-a-night-2-booth.webp',
+      'hack-a-night-1-team.webp',
       'hack-a-night-3-mentoring.webp',
       'hack-a-night-4-badges.webp',
       'hack-a-night-5-bonfire.webp',
@@ -52,7 +54,7 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     ],
     postUrl: 'https://lnkd.in/p/ggbJBPn9',
     caption: '',
-    linkedEvent: 'pvgcoe-2026',
+    linkedEvent: 'PVGCOE-2026',
   },
   {
     id: 'post-dyp-kurukshetra-2026',
@@ -61,9 +63,16 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     event: 'Kurukshetra — National Level Hackathon (D. Y. Patil, Pune)',
     // Up to 8 WebP files in public/assets/posts/ (e.g. 'dyp-1.webp', ..., 'dyp-8.webp')
     images: [
+      'KURUKSHETRA-1.jpg',
+      'KURUKSHETRA-2.jpg',
+      'KURUKSHETRA-3.jpg',
+      'KURUKSHETRA-7.jpg',
+      'KURUKSHETRA-4.jpg',
+      'KURUKSHETRA-5.jpg',
+      'KURUKSHETRA-6.jpg',
     ],
     // TODO: [CONFIRM LinkedIn post URL for DYP Kurukshetra]
-    postUrl: null,
+    postUrl: 'https://lnkd.in/p/gAwXW-Ys',
     // TODO: Paste exact LinkedIn caption when available
     caption: '',
     linkedEvent: 'dyp-kurukshetra-2026',
@@ -75,7 +84,15 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '17–18 Sept 2026',
     event: 'MET Bhujbal Knowledge City, Nashik',
     // Up to 8 WebP files in public/assets/posts/ (e.g. 'met-1.webp', ..., 'met-8.webp')
-    images: [],
+    images: [
+      'MET-1.webp',
+      'MET-2.webp',
+      'MET-3.webp',
+      'MET-4.webp',
+      'MET-5.webp',
+      'MET-6.webp',
+      'MET-7.webp',
+    ],
     postUrl: 'https://lnkd.in/p/gXXx2V46',
     // TODO: Paste exact LinkedIn caption when available
     caption: '',
@@ -88,6 +105,7 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     date: '10 Apr 2026',
     event: 'IDE Bootcamp (Edition 3)',
     images: [
+      'ide-bootcamp-5-campus.jpg',
       'ide-bootcamp-1-valedictory.webp',
       'ide-bootcamp-2-certificate.webp',
       'ide-bootcamp-3-memento.webp',
@@ -97,6 +115,6 @@ export const LINKEDIN_POSTS: LinkedInPost[] = [
     caption:
       "🎓 Day 5 at IDE Bootcamp — Edition 3, Phase 1 | April 10, 2026\n\nAnd just like that — five days that changed everything. 🙌 Day 5 was the grand finale of the 3rd Edition of the Innovation, Design & Entrepreneurship (IDE) Bootcamp — and what a day it was. From mastering our pitch to walking away with certifications and memories that will last a lifetime, today was the perfect culmination of an extraordinary journey. 🚀\n\n🏆 Valedictory Session — Certifications & Mementos\nThe bootcamp concluded with a beautiful Valedictory Session — a moment of pride, reflection, and gratitude.\n🎓 We received our official Certifications from All India Council for Technical Education (AICTE), MoE Innovation Cell, Wadhwani Foundation, and SBI Foundation\n🏅 We were honoured with Mementos in recognition of our participation and effort\n🤝 We built connections with fellow innovators, mentors, and industry experts that will last well beyond these five days\n\n🙏 A Note of Gratitude\nThis bootcamp has been one of the most defining experiences of our journey as student entrepreneurs. We are deeply grateful to:\n🙌 All India Council for Technical Education (AICTE) & MoE Innovation Cell (MoE-MIC) — for creating this national platform for student innovation\n🌟 Wadhwani Foundation — for world-class mentorship, sessions, and expert guidance\n🏦 SBI Foundation — for supporting and enabling this initiative\n🏛️ MVPS's KBT College of Engineering, Nashik — our host institute, for the warmth and excellent organisation\n🏫 KVN Naik SPS' Loknete Gopinathji Munde Institute of Engineering Education & Research, Nashik",
     linkedEvent: 'ide-bootcamp-2026',
-    todoNote: 'TODO: Add up to 8 WebP photos in public/assets/posts/',
+    // todoNote: 'TODO: Add up to 8 WebP photos in public/assets/posts/',
   },
 ];
